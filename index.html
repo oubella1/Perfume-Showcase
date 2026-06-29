@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AURA - A luxurious sensory experience. Discover our premium Eau de Parfum crafted with gold amber, jasmine, and warm woods.">
+    <title>AURA | Luxury Eau de Parfum</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">AURA</div>
+        <nav class="nav">
+            <a href="#hero" class="nav-link active">Home</a>
+            <a href="#scents" class="nav-link">Scent Profile</a>
+            <a href="#collection" class="nav-link">The Collection</a>
+            <a href="#order" class="nav-link">Reserve Now</a>
+        </nav>
+        <div class="header-action">
+            <a href="#order" class="btn btn-outline" id="reserve-header-btn">Reserve Bottle</a>
+        </div>
+
+        <button class="menu-toggle" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Introducing a New Olfactory Masterpiece</span>
+                <h1 class="hero-title">A Symphony of Amber & Light</h1>
+                <p class="hero-description">
+                    AURA represents the height of modern perfumery. Handcrafted in limited batches, it merges warm golden amber, radiant orange blossom, and velvet base woods into an unforgettable signature scent.
+                </p>
+                <div class="hero-actions">
+                    <a href="#order" class="btn btn-primary" id="discover-btn">Experience Aura</a>
+                    <a href="#scents" class="btn btn-text" id="learn-more-btn">Explore Notes &rarr;</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-image-glow"></div>
+                <img src="assets/perfume_bottle.png" alt="AURA Luxury Perfume Bottle" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <section id="scents" class="scents-section">
+        <div class="section-header">
+            <span class="section-subtitle">Scent Architecture</span>
+            <h2 class="section-title">The Three Olfactory Pillars</h2>
+            <div class="title-divider"></div>
+        </div>
+
+        <div class="scents-container">
+
+            <div class="scents-selectors">
+                <div class="scent-card active" data-note="top">
+                    <div class="scent-card-header">
+                        <span class="note-time">Immediate Impression</span>
+                        <h3>Top Notes</h3>
+                    </div>
+                    <p class="scent-card-excerpt">Bright citrus zest and velvet pear opening that dances on the skin.</p>
+                </div>
+
+                <div class="scent-card" data-note="heart">
+                    <div class="scent-card-header">
+                        <span class="note-time">The Core Identity</span>
+                        <h3>Heart Notes</h3>
+                    </div>
+                    <p class="scent-card-excerpt">Radiant jasmine sambac and rich orange blossom adding depth and warmth.</p>
+                </div>
+
+                <div class="scent-card" data-note="base">
+                    <div class="scent-card-header">
+                        <span class="note-time">Lasting Memory</span>
+                        <h3>Base Notes</h3>
+                    </div>
+                    <p class="scent-card-excerpt">Gilded amber, sandalwood, and Madagascar vanilla lingering for hours.</p>
+                </div>
+            </div>
+
+            <div class="scents-details-pane">
+                <div class="pane-content active" id="note-top">
+                    <span class="pane-tag">Top Layer</span>
+                    <h3 class="pane-title">Citrus Zest &amp; Velvet Pear</h3>
+                    <p class="pane-description">
+                        The journey begins with an ethereal explosion of sun-drenched Italian bergamot combined with a sweet, crisp chord of velvet French pear. These light molecules evaporate quickly but leave a lasting impression of freshness, energy, and sophisticated clarity.
+                    </p>
+                    <div class="ingredients-grid">
+                        <div class="ingredient">
+                            <div class="ing-circle">🍊</div>
+                            <span>Italian Bergamot</span>
+                        </div>
+                        <div class="ingredient">
+                            <div class="ing-circle">🍐</div>
+                            <span>Velvet Pear</span>
+                        </div>
+                        <div class="ingredient">
+                            <div class="ing-circle">🌿</div>
+                            <span>Neroli Petals</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pane-content" id="note-heart">
+                    <span class="pane-tag">Heart Layer</span>
+                    <h3 class="pane-title">Jasmine Sambac &amp; Orange Blossom</h3>
+                    <p class="pane-description">
+                        As the opening notes soften, the true character of AURA emerges. Hand-picked night-blooming jasmine sambac is woven seamlessly with fresh orange blossom. This floral-opulent heart delivers a passionate yet balanced warmth that defines the elegance of the wearer.
+                    </p>
+                    <div class="ingredients-grid">
+                        <div class="ingredient">
+                            <div class="ing-circle">🌸</div>
+                            <span>Jasmine Sambac</span>
+                        </div>
+                        <div class="ingredient">
+                            <div class="ing-circle">🌼</div>
+                            <span>Orange Blossom</span>
+                        </div>
+                        <div class="ingredient">
+                            <div class="ing-circle">🌹</div>
+                            <span>Rose Damascena</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pane-content" id="note-base">
+                    <span class="pane-tag">Base Layer</span>
+                    <h3 class="pane-title">Gilded Amber, Sandalwood &amp; Vanilla</h3>
+                    <p class="pane-description">
+                        The ultimate dry-down reveals the soul of the fragrance. Rich, golden amber absolute is matched with creamy Australian sandalwood and a sweet, grounding touch of raw Madagascar vanilla pods. These heavy, complex molecules hold to the skin for over 12 hours, creating a mysterious, unforgettable trail.
+                    </p>
+                    <div class="ingredients-grid">
+                        <div class="ingredient">
+                            <div class="ing-circle">🪵</div>
+                            <span>Sandalwood</span>
+                        </div>
+                        <div class="ingredient">
+                            <div class="ing-circle">🍯</div>
+                            <span>Golden Amber</span>
+                        </div>
+                        <div class="ingredient">
+                            <div class="ing-circle">🍦</div>
+                            <span>Madagascar Vanilla</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="collection" class="collection-section">
+        <div class="section-header">
+            <span class="section-subtitle">Exquisite Variations</span>
+            <h2 class="section-title">The Aura Collection</h2>
+            <div class="title-divider"></div>
+        </div>
+
+        <div class="carousel-container">
+            <button class="carousel-btn prev-btn" aria-label="Previous Project">&larr;</button>
+            <div class="carousel-track-wrapper">
+                <div class="carousel-track">
+
+                    <div class="collection-card active">
+                        <div class="card-img-container">
+                            <div class="card-tag">Signature</div>
+                            <img src="assets/perfume_bottle.png" alt="AURA Classic" class="card-image">
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">AURA Classic</h3>
+                            <span class="card-type">Eau de Parfum (100ml)</span>
+                            <p class="card-desc">The flagship scent. An intricate mix of warm amber, soft citrus, and delicate florals.</p>
+                            <div class="card-footer">
+                                <span class="card-price">$165.00</span>
+                                <a href="#order" class="btn btn-sm btn-primary order-select-btn" data-product="Aura Classic - $165">Reserve</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="collection-card">
+                        <div class="card-img-container">
+                            <div class="card-tag">Night</div>
+                            <img src="assets/perfume_bottle.png" alt="AURA Nuit" class="card-image dark-variant">
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">AURA Nuit</h3>
+                            <span class="card-type">Eau de Parfum (100ml)</span>
+                            <p class="card-desc">Sensual and deep. Amplified sandalwood notes with dark musk and spicy cardamom.</p>
+                            <div class="card-footer">
+                                <span class="card-price">$180.00</span>
+                                <a href="#order" class="btn btn-sm btn-primary order-select-btn" data-product="Aura Nuit - $180">Reserve</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="collection-card">
+                        <div class="card-img-container">
+                            <div class="card-tag">Fresh</div>
+                            <img src="assets/perfume_bottle.png" alt="AURA Jour" class="card-image light-variant">
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">AURA Jour</h3>
+                            <span class="card-type">Eau de Parfum (100ml)</span>
+                            <p class="card-desc">Bright and light. Energetic green tea leaves, white lily, and crisp clean linen.</p>
+                            <div class="card-footer">
+                                <span class="card-price">$150.00</span>
+                                <a href="#order" class="btn btn-sm btn-primary order-select-btn" data-product="Aura Jour - $150">Reserve</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn next-btn" aria-label="Next Project">&rarr;</button>
+        </div>
+
+        <div class="carousel-dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="testimonials-container">
+            <span class="quote-icon">“</span>
+            <div class="testimonial-slider">
+                <div class="testimonial-slide active">
+                    <p class="testimonial-text">
+                        "AURA is unlike any scent I have worn. It transitions beautifully throughout the day. From the crisp pear opening to the warm vanilla-amber finish, I receive compliments wherever I go."
+                    </p>
+                    <cite class="testimonial-author">Eleanora Vance, Fashion Director</cite>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">
+                        "The craftsmanship is evident. The bottle looks like a piece of art on my vanity, and the fragrance itself lasts incredibly long. Aura Nuit has become my signature evening perfume."
+                    </p>
+                    <cite class="testimonial-author">Julian Devereaux, Connoisseur</cite>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="t-nav-btn prev-t-btn" aria-label="Previous Testimonial">&larr;</button>
+                <button class="t-nav-btn next-t-btn" aria-label="Next Testimonial">&rarr;</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="order-section">
+        <div class="order-container">
+            <div class="order-info">
+                <span class="section-subtitle">Exclusivity Guaranteed</span>
+                <h2 class="order-title">Reserve Your Signature Bottle</h2>
+                <p class="order-description">
+                    Due to the rare ingredients and traditional hand-pouring process, each batch of AURA is strictly limited. Enter your information below to reserve a bottle from the current micro-batch. Our concierge will contact you within 24 hours to confirm your billing and shipping details.
+                </p>
+                <div class="concierge-features">
+                    <div class="feature-item">
+                        <span class="feature-bullet">✦</span>
+                        <div>
+                            <h4>Complimentary Personalization</h4>
+                            <p>Engrave your bottle with custom gold calligraphy initials.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-bullet">✦</span>
+                        <div>
+                            <h4>Global Insured Shipping</h4>
+                            <p>Fast, tracked shipping in premium velvet-lined presentation boxes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="order-form-container">
+                <form id="reservation-form" class="reservation-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="E.g., Charlotte Sterling" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="E.g., charlotte@domain.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="selection">Select Your Scent</label>
+                        <select id="selection" name="selection" required>
+                            <option value="Aura Classic - $165">AURA Classic (100ml) — $165.00</option>
+                            <option value="Aura Nuit - $180">AURA Nuit (100ml) — $180.00</option>
+                            <option value="Aura Jour - $150">AURA Jour (100ml) — $150.00</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="engraving">Engraving Initials (Optional)</label>
+                        <input type="text" id="engraving" name="engraving" placeholder="E.g., C.S." maxlength="4">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                        Submit Reservation
+                    </button>
+
+                    <div id="form-message" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <h2 class="logo">AURA</h2>
+                <p>Curating exceptional sensory experiences for the discerning individual.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#scents">Scent Profile</a></li>
+                    <li><a href="#collection">Collection</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA Fragrances Inc. All rights reserved.</p>
+            <p>Designed for Luxury portfolio showcase.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
